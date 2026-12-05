@@ -13,7 +13,7 @@ Simple Gas Gauge Project Using ESP32-S3 and GC9A01 Round Display.
 
 ## Software Assumptions
 * Developing on Ubuntu V26.04 (V24.04 may be ok, but untested)
-* ESP EEZ-Studio installed: example ~/bin/eez-studio/squashfs-root
+* ESP Dev Kit
 * mpremote installed
 
 ## Build and Install Step
@@ -25,3 +25,5 @@ tools/build.sh
 tools/deploy_mp.sh
 tools/deploy_app.sh
 ```
+
+You may have to put the ESP32-S3 into boot mode: press & hold reset, next press boot, finally release reset.
